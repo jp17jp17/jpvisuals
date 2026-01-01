@@ -1,0 +1,93 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+<meta charset="UTF-8" />\
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />\
+<title>JP Visuals</title>\
+<style>\
+:root\{\
+  --bg:#f3efe7;\
+  --accent:#b8a58a;\
+  --text:#3a2f25;\
+\}\
+*\{box-sizing:border-box;\}\
+body\{\
+  margin:0;font-family:system-ui, sans-serif;background:var(--bg);color:var(--text);\
+\}\
+header\{\
+  display:flex;justify-content:space-between;align-items:center;\
+  padding:1rem 2rem;position:fixed;width:100%;top:0;background:rgba(243,239,231,0.9);backdrop-filter:blur(6px);\
+\}\
+.logo\{font-weight:600;letter-spacing:1px;\}\
+nav a\{margin-left:1.5rem;text-decoration:none;color:var(--text);\}\
+.hamburger\{cursor:pointer;display:flex;flex-direction:column;gap:4px;\}\
+.hamburger span\{width:22px;height:2px;background:var(--text);\} \
+main\{padding-top:100px;max-width:1100px;margin:auto;\}\
+.categories\{\
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;padding:2rem;\
+\}\
+.card\{\
+  padding:3rem 2rem;border:1px solid var(--accent);border-radius:12px;text-align:center;\
+  cursor:pointer;transition:all .4s ease;background:#fff;\
+\}\
+.card:hover\{transform:translateY(-6px);box-shadow:0 10px 30px rgba(0,0,0,0.08);\} \
+.section\{display:none;opacity:0;transform:translateY(20px);transition:all .6s ease;padding:3rem 2rem;\}\
+.section.active\{display:block;opacity:1;transform:none;\}\
+footer\{text-align:center;padding:2rem;color:#777;\}\
+</style>\
+</head>\
+<body>\
+<header>\
+  <div style="display:flex;align-items:center;gap:1rem">\
+    <div class="hamburger" onclick="toggleMenu()">\
+      <span></span><span></span><span></span>\
+    </div>\
+    <div class="logo">JP VISUALS</div>\
+  </div>\
+  <nav>\
+    <a href="#about">About</a>\
+    <a href="#contact">Contact</a>\
+  </nav>\
+</header>\
+\
+<main>\
+<section id="home" class="section active">\
+  <div class="categories">\
+    <div class="card" onclick="showSection('sports')">Sports</div>\
+    <div class="card" onclick="showSection('weddings')">Weddings & Proposals</div>\
+    <div class="card" onclick="showSection('occasions')">Special Occasions</div>\
+    <div class="card" onclick="showSection('arsenal')">Arsenal</div>\
+    <div class="card" onclick="showSection('corporate')">Corporate</div>\
+    <div class="card" onclick="showSection('landscape')">Landscapes & Cityscapes</div>\
+  </div>\
+</section>\
+\
+<section id="sports" class="section"><h2>Sports</h2><p>Add your sports gallery here.</p></section>\
+<section id="weddings" class="section"><h2>Weddings & Proposals</h2><p>Add wedding/proposal images.</p></section>\
+<section id="occasions" class="section"><h2>Special Occasions</h2><p>Add occasion images.</p></section>\
+<section id="arsenal" class="section"><h2>Arsenal</h2><p>Add Arsenal photos.</p></section>\
+<section id="corporate" class="section"><h2>Corporate</h2><p>Add corporate work.</p></section>\
+<section id="landscape" class="section"><h2>Landscapes & Cityscapes</h2><p>Add landscape/city photos.</p></section>\
+</main>\
+\
+<footer>\'a9 JP Visuals</footer>\
+\
+<script>\
+function showSection(id)\{\
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));\
+  document.getElementById(id).classList.add('active');\
+\}\
+function toggleMenu()\{\
+  showSection('home');\
+\}\
+</script>\
+</body>\
+</html>\
+}
